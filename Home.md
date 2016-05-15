@@ -1,7 +1,14 @@
-**Code4Health Amianto** parte da un assunto: non esiste un quadro nazionale aggiornato sulla mappatura dei siti contenenti amianto in Italia, esiste un grave ritardo delle istituzioni nell'aggiornare e nel comunicare lo stato dei siti da bonificare, e dei siti bonificati. 
-Serve un aiuto ai giornalisti che tengono alta l'attenzione sul tema, e servono maggiori conoscenze condivise per esercitare una pressione civica nella richiesta di accesso ai dati che ancora mancano all'appello.
+**Code4Health Amianto** parte da un assunto: non esiste un quadro nazionale aggiornato sulla mappatura dei siti contenenti amianto in Italia, esiste un grave ritardo delle istituzioni nell'aggiornare e nel comunicare lo stato dei siti da bonificare, e dei siti bonificati. <br/>
+Aiutiamo i giornalisti che tengono alta l'attenzione sul tema: servono maggiori conoscenze condivise per esercitare una pressione civica collettiva nella **richiesta di accesso ai dati** che ancora mancano all'appello.
 
-Siamo partiti da un primo quadro generale, e dall'individuazione delle fonti a disposizione: l'obiettivo è quello di aggregare quello che abbiamo, visto che la [mappatura presente nel sito del Ministero dell'Ambiente](http://www.bonifiche.minambiente.it/piano_amianto.html) non viene aggiornata con i singoli aggiornamenti delle Regioni.
+I passaggi che ci siamo immaginati sono stati:
+1.  mappare lo stato attuale dei siti contaminati con l'amianto;
+2.  aggregare quei comuni e quelle regioni che ancora non hanno presentato i dati
+3.  stimolare richieste di accesso civico in maniera massiccia, per far vedere l'estremo interesse che c'è su questi temi
+
+Siamo partiti da una mappatura iniziale delle fonti che ci sono a disposizione: la [mappatura presente nel sito del Ministero dell'Ambiente](http://www.bonifiche.minambiente.it/piano_amianto.html) non viene aggiornata con i singoli aggiornamenti delle Regioni, pur presenti e pubblicati nel corso del 2015.
+
+Il primo passo, anche quello più tecnico, è quello di creare una visione organica dei dati aggiornati.
 
 ##Indice ##
 
