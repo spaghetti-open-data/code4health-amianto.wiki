@@ -2,6 +2,7 @@
 Aiutiamo i giornalisti che tengono alta l'attenzione sul tema: servono maggiori conoscenze condivise per esercitare una pressione civica collettiva nella **richiesta di accesso ai dati** che ancora mancano all'appello.
 
 I passaggi che ci siamo immaginati sono stati:
+
 1.  mappare lo stato attuale dei siti contaminati con l'amianto;
 2.  aggregare quei comuni e quelle regioni che ancora non hanno presentato i dati
 3.  stimolare richieste di accesso civico in maniera massiccia, per far vedere l'estremo interesse che c'è su questi temi
