@@ -3,8 +3,8 @@ Le fonti, sia nazionali che regionali, sono in questo Google Sheet:
 
 Ci sono anche fonti create in modalità _crowd_ dalla società civile, a valle delle inchieste pubblicate su Wired, e di alcune azioni individuali di attivisti legati al mondo Open Data.
 
-Esplicitare le fonti usate, rende chiaro a chi conosce i dati se ne mancano alcune. 
-Il significato dei metadati abbozzati è:
+Esplicitare le fonti usate ci aiuta a capire se ne abbiamo dimenticate alcune.
+Questi sono i metadati con cui abbiamo raccolto le fonti:
 
 * **URL**: indirizzo URL per il download diretto del dataset;
 * **Titolo del set di dati**: un titolo per capire di cosa si parla;
