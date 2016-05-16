@@ -13,4 +13,5 @@ Il primo passo, anche quello più tecnico, è quello di creare una visione organ
 
 ##Indice ##
 
-1. [Quali dati e quali fonti](https://github.com/spaghetti-open-data/code4health-amianto/wiki/Quali-fonti-abbiamo-usato)
+1. [Il brainstorming a SOD16](https://github.com/spaghetti-open-data/code4health-amianto/wiki/Brainstorming-iniziale-a-SOD16)
+2. [Quali dati e quali fonti](https://github.com/spaghetti-open-data/code4health-amianto/wiki/Quali-fonti-abbiamo-usato)
