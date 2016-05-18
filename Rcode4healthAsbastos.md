@@ -53,7 +53,7 @@ Lo script fa usa dell'unica funzione attualmente implementata "getAsbestosFile" 
 
 Questa funzione ATTUALMENTE legge ongi silo files (cioè ogni singola sorgente di dati)  è un wrapper di 'readOGR' (pacchetto "rgdal") per i dati SHP e GEOJSON , già georeferenziati, mentre nel caso CSV usa "read.data" (pachetto base). 
 La funzione è in divenire, nel senso che prossimamente inserirò una opzione per georeferenziare direttamente i CSV dai campi coordinate trovati nelle tabelle. 
-Il pacchetto dipenda da [rgdal](https://cran.r-project.org/web/packages/rgdal/index.html) e "stringr[stringr](https://cran.r-project.org/web/packages/stringr/index.html)" (per la gestione delle stringhe di caratteri).
+Il pacchetto dipenda da [rgdal](https://cran.r-project.org/web/packages/rgdal/index.html) e [stringr](https://cran.r-project.org/web/packages/stringr/index.html) (per la gestione delle stringhe di caratteri).
 Ulteriori lavori sulle tabelle sono da farsi via via seguendo le indicazioni fornite nei file README.md che si creeranno per ogni sorgente di dato. 
 
 
