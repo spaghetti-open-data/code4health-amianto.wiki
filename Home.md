@@ -1,5 +1,6 @@
 **Code4Health Amianto** parte da un assunto: non esiste un quadro nazionale aggiornato sulla mappatura dei siti contenenti amianto in Italia. Esiste un grave ritardo delle istituzioni nell'aggiornare e nel comunicare lo stato dei siti da bonificare, e dei siti bonificati. <br/>
-Aiutiamo i giornalisti che tengono alta l'attenzione sul tema: servono maggiori conoscenze condivise per esercitare una pressione civica collettiva nella **richiesta di accesso ai dati** che mancano ancora all'appello.
+
+Vogliamo aiutare i giornalisti che tengono alta l'attenzione sul tema: servono maggiori conoscenze condivise per esercitare una pressione civica collettiva nella **richiesta di accesso ai dati** che mancano ancora all'appello.
 
 I passaggi che ci siamo immaginati sono stati:
 
@@ -8,9 +9,9 @@ I passaggi che ci siamo immaginati sono stati:
 3.  stimolare **richieste di accesso civico** in maniera massiccia, per far emergere l'estremo interesse che c'è su questi temi, visto che riguardano la salute di tutti noi;
 4.  nuove forme _crowd_ di raccolta dei dati, come un **BOT su Telegram**. 
 
-Siamo partiti da una mappatura iniziale delle fonti che ci sono a disposizione: la [mappatura presente nel sito del Ministero dell'Ambiente](http://www.bonifiche.minambiente.it/piano_amianto.html) non viene aggiornata con i singoli aggiornamenti delle Regioni, pur presenti e pubblicati nel corso del 2015.
+Siamo partiti da una mappatura iniziale delle fonti che ci sono a disposizione: la [mappatura presente nel sito del Ministero dell'Ambiente](http://www.bonifiche.minambiente.it/piano_amianto.html) non viene aggiornata con i singoli aggiornamenti delle Regioni, pur presenti e pubblicati anche durante il 2015.
 
-Il primo passo, anche quello più tecnico, è quello di creare una visione organica dei dati aggiornati.
+Il primo passo, che è quello più tecnico, è stato quello di creare e documentare una visione organica dei dati a disposizione.
 
 ##Indice ##
 
