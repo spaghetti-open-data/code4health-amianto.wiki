@@ -7,7 +7,7 @@ I passaggi che ci siamo immaginati sono stati:
 1.  mappare lo stato attuale dei siti contaminati con l'amianto;
 2.  aggregare quei comuni e quelle regioni che ancora non hanno presentato i dati;
 3.  stimolare **richieste di accesso civico** in maniera massiccia, per far emergere l'estremo interesse che c'è su questi temi, visto che riguardano la salute di tutti noi;
-4.  nuove forme _crowd_ di raccolta dei dati, come un **BOT su Telegram**. 
+4.  sperimentare nuove forme _crowd_ di raccolta dei dati, usando ad esempio un **BOT su Telegram**, oppure una Google Form che popola una mappa su OpenStreetMap, via umap. 
 
 Siamo partiti da una mappatura iniziale delle fonti che ci sono a disposizione: la [mappatura presente nel sito del Ministero dell'Ambiente](http://www.bonifiche.minambiente.it/piano_amianto.html) non viene aggiornata con i singoli aggiornamenti delle Regioni, pur presenti e pubblicati anche durante il 2015.
 
