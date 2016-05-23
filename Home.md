@@ -15,3 +15,4 @@ Il primo passo, anche quello più tecnico, è quello di creare una visione organ
 
 1. [Il brainstorming a SOD16](https://github.com/spaghetti-open-data/code4health-amianto/wiki/Brainstorming-iniziale-a-SOD16)
 2. [Quali dati e quali fonti](https://github.com/spaghetti-open-data/code4health-amianto/wiki/Quali-fonti-abbiamo-usato)
+3. [Analisi dei dati con R](https://github.com/spaghetti-open-data/code4health-amianto/wiki/Analisi-dei-dati-con-R-(Rcode4healthAsbestos))
