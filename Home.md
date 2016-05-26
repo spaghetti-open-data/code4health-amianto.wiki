@@ -19,3 +19,4 @@ Il primo passo, che è quello più tecnico, è stato quello di creare e document
 2. [Quali dati e quali fonti](https://github.com/spaghetti-open-data/code4health-amianto/wiki/Quali-fonti-abbiamo-usato)
 3. [Wired: il lavoro fatto aggregando alcuni dati](https://github.com/spaghetti-open-data/code4health-amianto/wiki/Wired:-il-lavoro-fatto-aggregando-alcuni-dati)
 4. [Analisi dei dati con R](https://github.com/spaghetti-open-data/code4health-amianto/wiki/Analisi-dei-dati-con-R-(Rcode4healthAsbestos))
+5. [Il bot di Telegram segnalazionebot](https://github.com/spaghetti-open-data/code4health-amianto/wiki/Il-bot-per-Telegram-segnalazionibot)
