@@ -23,5 +23,13 @@ L'utente scatta, salva e invia la foto
 
 e il bot segnala l'avvenuta registrazione della **segnalazione**
 
+![](http://108.161.134.31:8800/static/img/grazie.jpg)
 
+### I comandi
 
+Sono disponibili i seguenti comandi
+
+* /info  - fornisce le informazioni di base per l'uso del bot
+* /help  - sinonimo di /info
+* /map   - restituisce l'indirizzo al quale si trova la mappa delle segnalazioni
+* /stato - restituisce il numero delle segnalazioni registrate dall'utente
