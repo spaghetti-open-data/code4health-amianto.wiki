@@ -3,3 +3,4 @@
 3. [Quali fonti abbiamo usato](https://github.com/spaghetti-open-data/code4health-amianto/wiki/Quali-fonti-abbiamo-usato)
     1. [Wired: il lavoro fatto aggregando alcuni dati](https://github.com/spaghetti-open-data/code4health-amianto/wiki/Wired:-il-lavoro-fatto-aggregando-alcuni-dati)
 4. [Analisi dei dati con R](https://github.com/spaghetti-open-data/code4health-amianto/wiki/Analisi-dei-dati-con-R-%28Rcode4healthAsbestos%29)
+5. [Il BOT su Telegram per le segnalazioni](https://github.com/spaghetti-open-data/code4health-amianto/wiki/Il-bot-per-Telegram-segnalazionibot)
